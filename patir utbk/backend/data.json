@@ -1,0 +1,233 @@
+{
+  "subjects": [
+    "Matematika",
+    "Fisika",
+    "Biologi",
+    "Kimia",
+    "Bahasa Inggris",
+    "Bahasa Indonesia",
+    "Ekonomi",
+    "Sosiologi",
+    "Sejarah",
+    "Geografi",
+    "Komputer"
+  ],
+  "mappings": [
+    {
+      "subjects": ["Matematika", "Fisika"],
+      "majors": [
+        {
+          "name": "Teknik Elektro",
+          "description": "Jurusan yang mempelajari sistem kelistrikan dan elektronika.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia", "note": "Kampus top nasional" },
+            { "name": "Institut Teknologi Bandung" }
+          ]
+        },
+        {
+          "name": "Teknik Mesin",
+          "description": "Jurusan yang berfokus pada mekanika dan energi.",
+          "recommended_universities": [
+            { "name": "Universitas Gadjah Mada" },
+            { "name": "ITS Surabaya" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Biologi", "Kimia"],
+      "majors": [
+        {
+          "name": "Kedokteran",
+          "description": "Mempelajari tubuh manusia dan ilmu kesehatan.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "Universitas Airlangga" }
+          ]
+        },
+        {
+          "name": "Farmasi",
+          "description": "Mempelajari obat-obatan dan bahan kimia medis.",
+          "recommended_universities": [
+            { "name": "ITB" },
+            { "name": "Universitas Padjadjaran" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Geografi", "Ekonomi"],
+      "majors": [
+        {
+          "name": "Ekonomi Pembangunan",
+          "description": "Menganalisis pembangunan wilayah dan ekonomi makro.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "UGM" },
+            { "name": "Universitas Airlangga" }
+          ]
+        },
+        {
+          "name": "Perencanaan Wilayah dan Kota",
+          "description": "Gabungan ilmu geografi dan ekonomi untuk perencanaan tata ruang.",
+          "recommended_universities": [
+            { "name": "Institut Teknologi Bandung" },
+            { "name": "Universitas Diponegoro" },
+            { "name": "ITS Surabaya" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Geografi", "Sejarah"],
+      "majors": [
+        {
+          "name": "Arkeologi",
+          "description": "Mempelajari peninggalan sejarah berdasarkan konteks geografis.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "UGM" },
+            { "name": "Universitas Udayana" }
+          ]
+        },
+        {
+          "name": "Hubungan Internasional",
+          "description": "Mengkaji dinamika antarnegara melalui aspek sejarah dan geografi.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "President University" },
+            { "name": "Universitas Padjadjaran" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Geografi", "Sosiologi"],
+      "majors": [
+        {
+          "name": "Ilmu Lingkungan",
+          "description": "Mempelajari hubungan manusia dan lingkungan.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "IPB University" },
+            { "name": "Universitas Airlangga" }
+          ]
+        },
+        {
+          "name": "Antropologi",
+          "description": "Meneliti budaya manusia dari perspektif sosial dan geografis.",
+          "recommended_universities": [
+            { "name": "UGM" },
+            { "name": "Universitas Hasanuddin" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Ekonomi", "Sosiologi"],
+      "majors": [
+        {
+          "name": "Ilmu Komunikasi",
+          "description": "Mempelajari strategi komunikasi dan perilaku sosial ekonomi.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "Universitas Padjadjaran" },
+            { "name": "Binus University" }
+          ]
+        },
+        {
+          "name": "Manajemen",
+          "description": "Mengelola sumber daya manusia, finansial, dan bisnis.",
+          "recommended_universities": [
+            { "name": "Universitas Airlangga" },
+            { "name": "Universitas Diponegoro" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Ekonomi", "Matematika"],
+      "majors": [
+        {
+          "name": "Akuntansi",
+          "description": "Mengelola keuangan, audit, dan perencanaan bisnis.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "Universitas Brawijaya" }
+          ]
+        },
+        {
+          "name": "Statistika",
+          "description": "Mengolah data numerik untuk riset ekonomi dan keuangan.",
+          "recommended_universities": [
+            { "name": "Institut Teknologi Bandung" },
+            { "name": "Universitas Airlangga" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Komputer", "Matematika"],
+      "majors": [
+        {
+          "name": "Teknik Informatika",
+          "description": "Mempelajari algoritma, software, dan kecerdasan buatan.",
+          "recommended_universities": [
+            { "name": "Institut Teknologi Bandung" },
+            { "name": "Universitas Gadjah Mada" }
+          ]
+        },
+        {
+          "name": "Data Science",
+          "description": "Menganalisis data besar untuk solusi berbasis teknologi.",
+          "recommended_universities": [
+            { "name": "Binus University" },
+            { "name": "Telkom University" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Komputer", "Bahasa Inggris"],
+      "majors": [
+        {
+          "name": "Sistem Informasi",
+          "description": "Menggabungkan dunia IT dan komunikasi bisnis global.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "Universitas Bina Nusantara" }
+          ]
+        },
+        {
+          "name": "Game Development",
+          "description": "Mempelajari desain, logika, dan narasi dalam game.",
+          "recommended_universities": [
+            { "name": "Telkom University" },
+            { "name": "Universitas Ciputra" }
+          ]
+        }
+      ]
+    },
+    {
+      "subjects": ["Sejarah", "Sosiologi"],
+      "majors": [
+        {
+          "name": "Pendidikan Sosiologi",
+          "description": "Mempersiapkan pendidik di bidang sosial dan sejarah masyarakat.",
+          "recommended_universities": [
+            { "name": "Universitas Negeri Yogyakarta" },
+            { "name": "Universitas Pendidikan Indonesia" }
+          ]
+        },
+        {
+          "name": "Ilmu Politik",
+          "description": "Mengkaji dinamika sosial dan kebijakan politik global.",
+          "recommended_universities": [
+            { "name": "Universitas Indonesia" },
+            { "name": "Universitas Airlangga" }
+          ]
+        }
+      ]
+    }
+  ]
+}
